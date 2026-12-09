@@ -7829,6 +7829,516 @@
       "statusCode": 301
     },
     {
+      "source": "/en/products",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/products/",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/pl/produkty",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/pl/produkty/",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/produkte",
+      "destination": "https://www.progamespoland.com/de/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/produkte/",
+      "destination": "https://www.progamespoland.com/de/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/productos",
+      "destination": "https://www.progamespoland.com/es.html#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/productos/",
+      "destination": "https://www.progamespoland.com/es.html#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/produits",
+      "destination": "https://www.progamespoland.com/fr/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/produits/",
+      "destination": "https://www.progamespoland.com/fr/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/it/products",
+      "destination": "https://www.progamespoland.com/it/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/it/products/",
+      "destination": "https://www.progamespoland.com/it/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/el/products",
+      "destination": "https://www.progamespoland.com/el/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/el/products/",
+      "destination": "https://www.progamespoland.com/el/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/ro/products",
+      "destination": "https://www.progamespoland.com/ro/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/ro/products/",
+      "destination": "https://www.progamespoland.com/ro/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/cs/products",
+      "destination": "https://www.progamespoland.com/cs/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/cs/products/",
+      "destination": "https://www.progamespoland.com/cs/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/hu/products",
+      "destination": "https://www.progamespoland.com/hu/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/hu/products/",
+      "destination": "https://www.progamespoland.com/hu/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/ru/products",
+      "destination": "https://www.progamespoland.com/ru/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/ru/products/",
+      "destination": "https://www.progamespoland.com/ru/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/bg/products",
+      "destination": "https://www.progamespoland.com/bg/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/bg/products/",
+      "destination": "https://www.progamespoland.com/bg/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/products",
+      "destination": "https://www.progamespoland.com/ar/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/products/",
+      "destination": "https://www.progamespoland.com/ar/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/kontakt",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/kontakt/",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/kontakt.html",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/kontakt.php",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact/",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact.html",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact.php",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us.html",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us.php",
+      "destination": "https://www.progamespoland.com/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-nas",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-nas/",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-nas.html",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-nas.php",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-firmie",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-firmie/",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-firmie.html",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-firmie.php",
+      "destination": "https://www.progamespoland.com/pl/producent-automatow-bokserskich.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about.html",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about.php",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us.html",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us.php",
+      "destination": "https://www.progamespoland.com/en/manufacturer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/oferta",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/oferta/",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/oferta.html",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/oferta.php",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/produkty",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/produkty/",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/produkty.html",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/produkty.php",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/automaty",
+      "destination": "https://www.progamespoland.com/pl/automaty-bokserskie.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/automaty/",
+      "destination": "https://www.progamespoland.com/pl/automaty-bokserskie.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/automaty.html",
+      "destination": "https://www.progamespoland.com/pl/automaty-bokserskie.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/automaty.php",
+      "destination": "https://www.progamespoland.com/pl/automaty-bokserskie.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/products.html",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/products.php",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/katalog",
+      "destination": "https://www.progamespoland.com/pl/katalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/katalog/",
+      "destination": "https://www.progamespoland.com/pl/katalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/katalog.html",
+      "destination": "https://www.progamespoland.com/pl/katalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/katalog.php",
+      "destination": "https://www.progamespoland.com/pl/katalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/catalog",
+      "destination": "https://www.progamespoland.com/catalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/catalog/",
+      "destination": "https://www.progamespoland.com/catalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/catalog.html",
+      "destination": "https://www.progamespoland.com/catalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/catalog.php",
+      "destination": "https://www.progamespoland.com/catalog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci/",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci.html",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci.php",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci-zamienne",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci-zamienne/",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci-zamienne.html",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/czesci-zamienne.php",
+      "destination": "https://www.progamespoland.com/pl/katalog.html?catalog=parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/serwis",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/serwis/",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/serwis.html",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/serwis.php",
+      "destination": "https://www.progamespoland.com/pl/#contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/galeria",
+      "destination": "https://www.progamespoland.com/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/galeria/",
+      "destination": "https://www.progamespoland.com/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/galeria.html",
+      "destination": "https://www.progamespoland.com/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/galeria.php",
+      "destination": "https://www.progamespoland.com/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sklep",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/sklep/",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/sklep.html",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/sklep.php",
+      "destination": "https://www.progamespoland.com/pl/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/shop",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/shop/",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/shop.html",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
+      "source": "/shop.php",
+      "destination": "https://www.progamespoland.com/#machines",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
       "has": [
         {
