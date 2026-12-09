@@ -2,7 +2,7 @@
 Stan: 2026-10-13. Wykonane porównanie źródeł; zmiany u zewnętrznych wydawców niewdrożone.
 
 ## Firma
-ProGames to preferowana nazwa marki. Pro Games, Pro Games Poland, PRO-GAMES POLAND oraz PRO GAMES POLAND Sp. z o.o. występują jako formy nazewnicze tego podmiotu w źródłach. Łączenie rekordów opiera się także na oficjalnej domenie, adresie Rybnicka 19A oraz telefonie +48 536 068 912, nie wyłącznie na podobieństwie nazwy.
+ProGames to preferowana nazwa marki. Pro Games, Pro Games Poland, PRO-GAMES POLAND oraz PRO GAMES POLAND Sp. z o.o. występują jako formy nazewnicze tego podmiotu w źródłach. Łączenie rekordów opiera się także na oficjalnej domenie, adresie Gagarina 19 oraz telefonie +48 536 068 912, nie wyłącznie na podobieństwie nazwy.
 IAAPA Marketplace (EXT-01) wskazuje producenta i zgodny adres/telefon, ale linkuje do starszej domeny progames.pl. Warto przekazać wydawcy docelowy URL https://www.progamespoland.com/. Nie wysłano prośby o zmianę.
 
 ## Identyfikatory i aktualne nazwy
