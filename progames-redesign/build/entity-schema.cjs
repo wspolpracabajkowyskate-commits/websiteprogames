@@ -24,7 +24,7 @@ const ORGANIZATION = {
   knowsAbout: ['boxing arcade machines', 'boxer machines', 'kicker machines', 'strength tester machines', 'amusement machines', 'automaty bokserskie'],
   email: 'office@progames.pl',
   telephone: '+48 536 068 912',
-  address: { '@type': 'PostalAddress', streetAddress: 'ul. Rybnicka 19A', postalCode: '44-335', addressLocality: 'Jastrzębie-Zdrój', addressCountry: 'PL' },
+  address: { '@type': 'PostalAddress', streetAddress: 'ul. Gagarina 19', postalCode: '44-268', addressLocality: 'Jastrzębie-Zdrój', addressCountry: 'PL' },
   taxID: '633-224-54-91',
   identifier: { '@type': 'PropertyValue', propertyID: 'REGON', value: '520986702' },
   contactPoint: [

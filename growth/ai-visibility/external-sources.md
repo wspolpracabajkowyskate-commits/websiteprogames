@@ -10,7 +10,7 @@ Zasada: każde źródło ma podawać markę **PRO GAMES**, status **producenta**
 | 2 | https://iaapa.org/partners/marketplace/progames-poland | Nazwa „PRO-GAMES POLAND”; typ: Manufacturer; opis ogólnikowy („automated solutions…”), **bez słowa o automatach bokserskich**; strona: http://www.progames.pl | Nazwa: PRO GAMES (PRO GAMES POLAND Sp. z o.o.); opis EN „długi” poniżej; kategoria Arcade & Video; strona https://www.progamespoland.com/; e-mail office@progames.pl | https://www.progamespoland.com/ | Konto członkowskie IAAPA (edycja profilu Marketplace) — ścieżki edycji nie zweryfikowano; alternatywnie kontakt z IAAPA |
 | 3 | https://www.uplayamerica.com/ | Wyłączny dystrybutor; nazywa producenta „Pro-Games Poland”; **brak linku do producenta** | Dopisać „Manufacturer: PRO GAMES (Poland) — https://www.progamespoland.com/” i zapis PRO GAMES | https://www.progamespoland.com/ | Wiadomość do partnera (szablon A) |
 | 4 | https://iaapa.org/partners/marketplace/uplay-america | Cytowany przy pytaniach „Who manufactures… / suppliers for distributors”; nazwa „Pro-Games Poland”, bez linku | Jak wyżej, w opisie profilu UPlay | https://www.progamespoland.com/ | Prośba w szablonie A |
-| 5 | https://www.highwaygames.com/arcade-manufacturers/pro-games-s.c./1350.html | „PRO-GAMES S.C.”, ul. Rybnicka 17, strona http://en.boxer-progames.com/ (martwa), 5 starych modeli | Nazwa PRO GAMES (PRO GAMES POLAND Sp. z o.o.), ul. Rybnicka 19A, strona https://www.progamespoland.com/, aktualny opis | https://www.progamespoland.com/ | https://www.highwaygames.com/contact/ (szablon B; procedury korekt nie potwierdzono) |
+| 5 | https://www.highwaygames.com/arcade-manufacturers/pro-games-s.c./1350.html | „PRO-GAMES S.C.”, ul. Rybnicka 17, strona http://en.boxer-progames.com/ (martwa), 5 starych modeli | Nazwa PRO GAMES (PRO GAMES POLAND Sp. z o.o.), ul. Gagarina 19, strona https://www.progamespoland.com/, aktualny opis | https://www.progamespoland.com/ | https://www.highwaygames.com/contact/ (szablon B; procedury korekt nie potwierdzono) |
 | 6 | https://parkmag.pl/relacje/polskie-firmy-na-targach-fee-w-bergamo/ | Zapis „Pro Games”, **siedziba podana jako Żory** (błąd), brak linku | Jastrzębie-Zdrój, zapis PRO GAMES, link | https://www.progamespoland.com/pl/ | Redakcja Parkmag (szablon C) |
 | 7 | https://parkmag.pl/iaapa-2017-pro-games/ | Opis „producent akcesoriów do automatów bokserskich”, brak linku | Dopisek redakcyjny: dziś producent automatów bokserskich + link | https://www.progamespoland.com/pl/ | Szablon C (niższy priorytet) |
 | 8 | https://www.favore.pl/produkt-nowy-automat-rozrywkowy-silomierz-boxer-easy-10759.html oraz https://www.favore.pl/produkt-automat-silowy-boxer-multiplayer-10764.html | Sprzedawca „Progames” (F.H.U. Progames Łukasz Dudek); link do http://boxer-progames.com/… (martwy) | Jeśli to Wasze konto: zmienić link na https://www.progamespoland.com/pl/automaty-bokserskie.html lub wyłączyć stare ogłoszenia | /pl/automaty-bokserskie.html | Panel sprzedawcy Favore |
@@ -18,7 +18,7 @@ Zasada: każde źródło ma podawać markę **PRO GAMES**, status **producenta**
 | 10 | https://www.facebook.com/BoxerProgames | Nazwa „Pro Games Poland - Amusement Machines”; pole „strona WWW” niezweryfikowane (Facebook blokuje odczyt) | Nazwa: „PRO GAMES – Boxing Arcade Machines”; kategoria: producent; strona: https://www.progamespoland.com/ | https://www.progamespoland.com/ | Ustawienia strony FB |
 | 11 | https://www.instagram.com/progames.pl/ (+ @progamesespana, @progamesargentina) | Nazwa „PRO-GAMES POLAND - Amusement Machines” | Nazwa „PRO GAMES | Boxing arcade machines”; bio: „Producent automatów bokserskich · Made in Poland”; link: https://www.progamespoland.com/ (oddziały: /es.html) | j.w. | Edycja profilu IG |
 | 12 | Profile wystawców targowych: IAAPA Expo Orlando 2026 (17–20.11), IAAPA Expo Europe, FEE, Amusement Expo | Profilu PRO GAMES nie znaleziono w wynikach; konkurent PUGATO ma profil „boxing machine manufacturer” z linkiem | Uzupełnić profil wystawcy: nazwa PRO GAMES, opis, strona | https://www.progamespoland.com/ | Portal wystawcy (konto targowe) — **przed 17.11** |
-| 13 | mapa.targeo.pl — wpisy F.H.U. PRO-Games (Rybnicka 17) i NIP 6332130434 | Dawne podmioty | Niski priorytet; zadbać o aktualny Profil Firmy w Google dla PRO GAMES POLAND Sp. z o.o., ul. Rybnicka 19A, ze stroną WWW | https://www.progamespoland.com/pl/ | Google Business Profile |
+| 13 | mapa.targeo.pl — wpisy F.H.U. PRO-Games (Rybnicka 17) i NIP 6332130434 | Dawne podmioty | Niski priorytet; zadbać o aktualny Profil Firmy w Google dla PRO GAMES POLAND Sp. z o.o., ul. Gagarina 19, ze stroną WWW | https://www.progamespoland.com/pl/ | Google Business Profile |
 
 ## Gotowe opisy
 
@@ -56,7 +56,7 @@ Subject: Correction request: manufacturer listing 1350 (PRO-GAMES S.C.)
 Hello,
 Your manufacturer page https://www.highwaygames.com/arcade-manufacturers/pro-games-s.c./1350.html lists our company with an old name, address and a website that no longer works (boxer-progames.com). Could you update it to:
 - Name: PRO GAMES (PRO GAMES POLAND Sp. z o.o.)
-- Address: ul. Rybnicka 19A, 44-335 Jastrzębie-Zdrój, Poland
+- Address: ul. Gagarina 19, 44-268 Jastrzębie-Zdrój, Poland
 - Website: https://www.progamespoland.com/
 - Description: [EN short description above]
 Current product range: https://www.progamespoland.com/en/boxing-machines.html
@@ -68,7 +68,7 @@ Temat: Prośba o korektę danych PRO GAMES w relacji z FEE 2026
 
 Dzień dobry,
 dziękujemy za relację „Polskie firmy na targach FEE w Bergamo”. Prosimy o dwie drobne poprawki dotyczące naszej firmy:
-1. Siedziba: PRO GAMES (PRO GAMES POLAND Sp. z o.o.) ma siedzibę i produkcję w **Jastrzębiu-Zdroju** (ul. Rybnicka 19A), nie w Żorach.
+1. Siedziba: PRO GAMES (PRO GAMES POLAND Sp. z o.o.) ma siedzibę i produkcję w **Jastrzębiu-Zdroju** (ul. Gagarina 19), nie w Żorach.
 2. Zapis marki: **PRO GAMES**  oraz — jeśli to możliwe — link do naszej strony: https://www.progamespoland.com/pl/
 Jeśli redakcja uzna to za stosowne, w artykule z IAAPA 2017 (https://parkmag.pl/iaapa-2017-pro-games/) prosimy o dopisek, że PRO GAMES jest dziś producentem automatów bokserskich.
 Pozdrawiamy,
