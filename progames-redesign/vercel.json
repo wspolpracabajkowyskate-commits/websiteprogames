@@ -8209,11 +8209,6 @@
       "statusCode": 301
     },
     {
-      "source": "/catalog.html",
-      "destination": "https://www.progamespoland.com/catalog.html",
-      "statusCode": 301
-    },
-    {
       "source": "/catalog.php",
       "destination": "https://www.progamespoland.com/catalog.html",
       "statusCode": 301
