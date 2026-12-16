@@ -139,7 +139,7 @@ function renderViews(variant){
   const stage=document.querySelector('.product-main-stage');
   if(views.length<2||!stage){viewBox?.remove();viewBox=null;return;}
   if(!viewBox){viewBox=document.createElement('div');viewBox.className='product-view-switch';stage.append(viewBox);}
-  viewBox.innerHTML=`<span class="product-view-label">${VIEW_TXT[0]}</span><div class="product-view-thumbs" role="group" aria-label="${VIEW_TXT[0]}">${views.map((v,i)=>`<button type="button" class="product-view-thumb" data-view="${i}" data-src="${v.image}" aria-pressed="false" aria-label="${VIEW_TXT[1]} ${i+1} / ${views.length}" title="${VIEW_TXT[1]} ${i+1} / ${views.length}"><img src="${v.image}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>`;
+  viewBox.innerHTML=`<div class="product-view-thumbs" role="group" aria-label="${VIEW_TXT[0]}">${views.map((v,i)=>`<button type="button" class="product-view-thumb" data-view="${i}" data-src="${v.image}" aria-pressed="false" aria-label="${VIEW_TXT[1]} ${i+1} / ${views.length}" title="${VIEW_TXT[1]} ${i+1} / ${views.length}"><img src="${v.image}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>`;
   viewBox.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>setView(views[Number(btn.dataset.view)])));
   markActiveView();
 }
