@@ -124,6 +124,33 @@ ${(p.features.length||p.spec.length||p.options.length)?`<section class="product-
 // static product pages already contain the configurator: add the WhatsApp button next to the quote button
 if(!document.querySelector('.config-whatsapp'))document.querySelectorAll('.config-quote').forEach(q=>q.insertAdjacentHTML('afterend',WA_BUTTON));
 let variantRequest=0;
+// Per-colour screen views (e.g. Monster 3 in 1): the colour swatch shows the first view,
+// the thumbnails under the photo switch to the same colour with other on-screen artwork.
+const VIEW_TXT=({pl:['EKRAN / ANIMACJA','Pokaż ekran'],de:['BILDSCHIRM / ANIMATION','Bildschirm anzeigen'],fr:['ÉCRAN / ANIMATION','Afficher l’écran'],es:['PANTALLA / ANIMACIÓN','Mostrar pantalla']})[lang]||['SCREEN / ANIMATION','Show screen'];
+let viewBox=null,viewRequest=0;
+function variantViews(variant){return ((variant&&variant.views)||[]).filter(v=>v&&v.image);}
+function markActiveView(){
+  if(!viewBox) return;
+  const current=document.querySelector('#productMainImage')?.getAttribute('src');
+  viewBox.querySelectorAll('[data-view]').forEach(btn=>{const active=btn.dataset.src===current;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active));});
+}
+function renderViews(variant){
+  const views=variantViews(variant);
+  const stage=document.querySelector('.product-main-stage');
+  if(views.length<2||!stage){viewBox?.remove();viewBox=null;return;}
+  if(!viewBox){viewBox=document.createElement('div');viewBox.className='product-view-switch';stage.append(viewBox);}
+  viewBox.innerHTML=`<span class="product-view-label">${VIEW_TXT[0]}</span><div class="product-view-thumbs" role="group" aria-label="${VIEW_TXT[0]}">${views.map((v,i)=>`<button type="button" class="product-view-thumb" data-view="${i}" data-src="${v.image}" aria-pressed="false" aria-label="${VIEW_TXT[1]} ${i+1} / ${views.length}" title="${VIEW_TXT[1]} ${i+1} / ${views.length}"><img src="${v.image}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>`;
+  viewBox.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>setView(views[Number(btn.dataset.view)])));
+  markActiveView();
+}
+function setView(view){
+  const img=document.querySelector('#productMainImage');
+  if(!view||!img||img.getAttribute('src')===view.image) return;
+  const token=++viewRequest;
+  const preload=new Image();
+  preload.onload=()=>{if(token!==viewRequest) return;img.src=view.image;markActiveView();};
+  preload.src=view.image;
+}
 function updateVariantLinks(){
   const variant=variantList[selectedIndex]||mainVariant;
   const selected=quoteOptions.filter(o=>selectedOptions.has(o.id));
@@ -183,6 +210,7 @@ function setVariant(index){
       btn.setAttribute('aria-pressed',String(active));
     });
     img.classList.remove('switching');img.setAttribute('aria-busy','false');status.textContent='';
+    viewRequest++;renderViews(variant);
     const url=new URL(location.href);url.searchParams.set('variant',variant.id);
     history.replaceState(null,'',url);
     updateVariantLinks();
@@ -194,6 +222,7 @@ function setVariant(index){
   };
   preload.src=variant.image;
 }
+renderViews(mainVariant);
 if(hasStaticDetail&&selectedIndex!==0) setVariant(selectedIndex);
 updateVariantLinks();
 

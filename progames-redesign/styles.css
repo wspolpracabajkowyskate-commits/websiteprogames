@@ -1091,3 +1091,20 @@ body.product-page-v2 .product-config-panel .gallery-variant-swatches{flex-wrap:w
 /* the PRO-GAMES POLAND name never breaks across lines (span added by build/typography.cjs) */
 .nw{white-space:nowrap}
 .nw.nw-wrap{white-space:normal}
+
+/* Per-colour screen views (Monster 3 in 1): overlay inside the photo stage */
+.product-main-stage .product-view-switch{position:absolute;z-index:3;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 8px;border-radius:16px;background:rgba(255,255,255,.92);border:1px solid #e9e9e5;box-shadow:0 6px 22px rgba(0,0,0,.08)}
+.product-view-label{font:650 8px/1.2 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#777d83;text-align:center;max-width:70px}
+.product-view-thumbs{display:flex;flex-direction:column;gap:8px}
+.product-main-stage .product-view-thumb{appearance:none;display:block;width:58px;height:auto;aspect-ratio:799/1080;padding:0;margin:0;border:1px solid #dfe1e3;border-radius:10px;background:#120a24;overflow:hidden;cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s}
+.product-main-stage .product-view-thumb{position:relative}
+.product-main-stage .product-view-switch .product-view-thumb img,body.product-page-v2 .product-layout-v23 .product-main-stage .product-view-switch .product-view-thumb img{position:absolute;display:block;max-width:none!important;max-height:none!important;width:240%!important;height:auto!important;left:-50.8%;top:-48.4%;padding:0!important;object-fit:fill!important;transform:none!important;transition:none!important;filter:none!important}
+.product-main-stage .product-view-thumb:hover{transform:translateY(-1px);border-color:#111}
+.product-main-stage .product-view-thumb.active{border-color:#111;box-shadow:0 0 0 2px #fff,0 0 0 4px #111}
+.product-main-stage .product-view-thumb:focus-visible{outline:2px solid #111;outline-offset:3px}
+@media (max-width:760px){
+  .product-main-stage .product-view-switch{top:auto;bottom:10px;right:10px;transform:none;padding:7px;gap:6px}
+  .product-view-label{display:none}
+  .product-view-thumbs{gap:6px}
+  .product-main-stage .product-view-thumb{width:36px}
+}

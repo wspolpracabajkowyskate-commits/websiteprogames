@@ -145,7 +145,7 @@ window.PRODUCTS={
         "color": "Red",
         "sourceImage": "https://static.wixstatic.com/media/d36c49_2ccdfe409adb4a62a3a9adcd9b5e3879~mv2.jpeg",
         "sourceFileName": "WhatsApp Image 2025-11-25 at 21.23.42 (1).jpeg",
-        "image": "/assets/products/monster-3in1-red-photo.webp"
+        "image": "/assets/products/monster-3in1-red-photo.webp","views":[{"id":"ready","image":"/assets/products/monster-3in1-red-photo.webp"},{"id":"challenge","image":"/assets/products/monster-3in1-red-challenge.webp"},{"id":"tournament","image":"/assets/products/monster-3in1-red-tournament.webp"}]
       },
       {
         "name": "Black",
@@ -154,7 +154,7 @@ window.PRODUCTS={
         "color": "Black",
         "sourceImage": "https://static.wixstatic.com/media/d36c49_d72a7ba8470a46a18b2be3187bd9b875~mv2.jpeg",
         "sourceFileName": "WhatsApp Image 2025-11-24 at 21.31.28.jpeg",
-        "image": "/assets/products/monster-3in1-black-photo.webp"
+        "image": "/assets/products/monster-3in1-black-photo.webp","views":[{"id":"ready","image":"/assets/products/monster-3in1-black-photo.webp"},{"id":"challenge","image":"/assets/products/monster-3in1-black-challenge.webp"},{"id":"tournament","image":"/assets/products/monster-3in1-black-tournament.webp"}]
       },
       {
         "name": "White",
@@ -163,7 +163,7 @@ window.PRODUCTS={
         "color": "White",
         "sourceImage": "https://static.wixstatic.com/media/d36c49_60dd3c05ac3045fd8bab9b8c141e2bdc~mv2.jpeg",
         "sourceFileName": "WhatsApp Image 2025-11-24 at 21.31.27.jpeg",
-        "image": "/assets/products/monster-3in1-white-photo.webp"
+        "image": "/assets/products/monster-3in1-white-photo.webp","views":[{"id":"ready","image":"/assets/products/monster-3in1-white-photo.webp"},{"id":"challenge","image":"/assets/products/monster-3in1-white-challenge.webp"},{"id":"tournament","image":"/assets/products/monster-3in1-white-tournament.webp"}]
       },
       {
         "name": "Yellow",
@@ -172,7 +172,7 @@ window.PRODUCTS={
         "color": "Yellow",
         "sourceImage": "https://static.wixstatic.com/media/d36c49_39249cce3907437787d188071719290d~mv2.jpeg",
         "sourceFileName": "WhatsApp Image 2025-11-25 at 21.23.42.jpeg",
-        "image": "/assets/products/monster-3in1-yellow-photo.webp"
+        "image": "/assets/products/monster-3in1-yellow-photo.webp","views":[{"id":"ready","image":"/assets/products/monster-3in1-yellow-photo.webp"},{"id":"challenge","image":"/assets/products/monster-3in1-yellow-challenge.webp"},{"id":"tournament","image":"/assets/products/monster-3in1-yellow-tournament.webp"}]
       },
       {
         "name": "Blue",
@@ -181,7 +181,7 @@ window.PRODUCTS={
         "color": "Blue",
         "sourceImage": "https://static.wixstatic.com/media/d36c49_f6e319708c734e2e8a424d07bb864c22~mv2.jpeg",
         "sourceFileName": "WhatsApp Image 2025-11-04 at 20.36.55.jpeg",
-        "image": "/assets/products/monster-3in1-blue-photo.webp"
+        "image": "/assets/products/monster-3in1-blue-photo.webp","views":[{"id":"ready","image":"/assets/products/monster-3in1-blue-photo.webp"},{"id":"challenge","image":"/assets/products/monster-3in1-blue-challenge.webp"},{"id":"tournament","image":"/assets/products/monster-3in1-blue-tournament.webp"}]
       },
       {
         "name": "Orange",
@@ -190,7 +190,7 @@ window.PRODUCTS={
         "color": "Orange",
         "sourceImage": "https://static.wixstatic.com/media/d36c49_b75ea8cc5bbf431294f5cdabd63ed930~mv2.jpg",
         "sourceFileName": "Monster3in1Orange.jpg",
-        "image": "/assets/products/monster-3in1-orange-photo.webp"
+        "image": "/assets/products/monster-3in1-orange-photo.webp","views":[{"id":"ready","image":"/assets/products/monster-3in1-orange-photo.webp"},{"id":"challenge","image":"/assets/products/monster-3in1-orange-challenge.webp"},{"id":"tournament","image":"/assets/products/monster-3in1-orange-tournament.webp"}]
       },
       {
         "name": "Green",
@@ -198,7 +198,7 @@ window.PRODUCTS={
         "id": "green",
         "color": "Green",
         "sourceFileName": "WhatsApp Image 2026-11-22 at 19.07.29 (2).jpeg",
-        "image": "/assets/products/monster-3in1-green-photo.webp"
+        "image": "/assets/products/monster-3in1-green-photo.webp","views":[{"id":"ready","image":"/assets/products/monster-3in1-green-photo.webp"},{"id":"challenge","image":"/assets/products/monster-3in1-green-challenge.webp"},{"id":"tournament","image":"/assets/products/monster-3in1-green-tournament.webp"}]
       }
     ],
     "source": "https://www.progamespoland.com/monster-3w1",
